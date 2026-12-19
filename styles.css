@@ -77,10 +77,8 @@ header {
 .brand-symbol {
   width: 35px;
   height: 35px;
-  border: 2px solid var(--red);
   display: grid;
   place-items: center;
-  font-size: 18px;
 }
 
 .brand-name span {
@@ -690,6 +688,9 @@ footer {
 
   .footer-content {
     flex-direction: column;
+    align-items: flex-start;
+  }
+}rection: column;
     align-items: flex-start;
   }
 }
